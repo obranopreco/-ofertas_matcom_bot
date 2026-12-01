@@ -1,5 +1,145 @@
 [
   {
+    "id": "22098927219",
+    "nome": "Disco Diamantado Turbo 110mm 4,3 Pol Extra Fino Corte Granit",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mehk6b1we4u926",
+    "preco_antigo": 19.9,
+    "preco_novo": 18.9,
+    "desconto_percentual": 5.0,
+    "link_afiliado": "https://s.shopee.com.br/LpAxLCtSR",
+    "detectada_em": "01/12/2026 10:42 UTC"
+  },
+  {
+    "id": "22398914317",
+    "nome": "Kit 5 Disco Diamantado Turbo 110mm 4,3 Pol Extra Fino Corte",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mehk6b1wfjep5f",
+    "preco_antigo": 63.9,
+    "preco_novo": 57.9,
+    "desconto_percentual": 9.0,
+    "link_afiliado": "https://s.shopee.com.br/4qHaJbvlKK",
+    "detectada_em": "01/12/2026 10:42 UTC"
+  },
+  {
+    "id": "58201714192",
+    "nome": "Jogo de Broca Para Madeira e Metal 9 Peças",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-822zg-mi1y7x7orjlv42",
+    "preco_antigo": 50.63,
+    "preco_novo": 40.51,
+    "desconto_percentual": 20.0,
+    "link_afiliado": "https://s.shopee.com.br/2gD5jcM0sX",
+    "detectada_em": "01/12/2026 10:41 UTC"
+  },
+  {
+    "id": "58201723224",
+    "nome": "Jogo De Brocas Para Metal 13 Peças 1.5 A 6.5mm",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-822zg-mi29agp2h7up68",
+    "preco_antigo": 47.3,
+    "preco_novo": 37.84,
+    "desconto_percentual": 20.0,
+    "link_afiliado": "https://s.shopee.com.br/2qWVvvLNXY",
+    "detectada_em": "01/12/2026 10:41 UTC"
+  },
+  {
+    "id": "23999113995",
+    "nome": "kit 30 arvores de natal com tinta e pincel para colorir atividade infantil e artesanato",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgatn3dbcemfbd",
+    "preco_antigo": 57.9,
+    "preco_novo": 55.0,
+    "desconto_percentual": 5.0,
+    "link_afiliado": "https://s.shopee.com.br/3g5cvMpMNS",
+    "detectada_em": "01/12/2026 10:40 UTC"
+  },
+  {
+    "id": "20199264401",
+    "nome": "Porta Ferramentas Multifuncional Para Eletricistas Solze Sem Cinto",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me7db3844ttt10",
+    "preco_antigo": 53.79,
+    "preco_novo": 47.33,
+    "desconto_percentual": 12.0,
+    "link_afiliado": "https://s.shopee.com.br/70M4tRZTv9",
+    "detectada_em": "01/12/2026 10:39 UTC"
+  },
+  {
+    "id": "23093555184",
+    "nome": "Kit 2 em 1 Cinto Duplo Para Ferramentas, Coldre Porta Furadeira & Cinto Porta F. Solze",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m35a3ozeetj94d",
+    "preco_antigo": 139.9,
+    "preco_novo": 121.71,
+    "desconto_percentual": 13.0,
+    "link_afiliado": "https://s.shopee.com.br/7AfV5kYqaA",
+    "detectada_em": "01/12/2026 10:39 UTC"
+  },
+  {
+    "id": "23599045166",
+    "nome": "Talhadeira Sds Plus Profissional Formao Resistente 14 X 250mm",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg5a2wt8gq2s12",
+    "preco_antigo": 19.9,
+    "preco_novo": 17.9,
+    "desconto_percentual": 10.0,
+    "link_afiliado": "https://s.shopee.com.br/9V3Ps18hWQ",
+    "detectada_em": "01/12/2026 10:39 UTC"
+  },
+  {
+    "id": "23794408069",
+    "nome": "Lâmina Arco Aço Carbono 24 Dentes 300mm 12 Pol Serra Bimetal",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mehaw4h9ecjl8b",
+    "preco_antigo": 17.9,
+    "preco_novo": 16.9,
+    "desconto_percentual": 6.0,
+    "link_afiliado": "https://s.shopee.com.br/W8b9TXosz",
+    "detectada_em": "01/12/2026 10:39 UTC"
+  },
+  {
+    "id": "19798276346",
+    "nome": "Jogo Serra Copo Mandril Chave Allen 11 Peças Aço Carbono Corte Preciso Madeira Metal",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwt-mcm5ixl4g4em57",
+    "preco_antigo": 51.07,
+    "preco_novo": 40.86,
+    "desconto_percentual": 20.0,
+    "link_afiliado": "https://s.shopee.com.br/3g5cvSICqh",
+    "detectada_em": "01/12/2026 10:38 UTC"
+  },
+  {
+    "id": "22799312183",
+    "nome": "Soprador Térmico com Bico Removível 2000W - 220V",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8260k-mjim3gr6se0w54",
+    "preco_antigo": 222.35,
+    "preco_novo": 177.88,
+    "desconto_percentual": 20.0,
+    "link_afiliado": "https://s.shopee.com.br/BVkkhHbwg",
+    "detectada_em": "01/12/2026 10:36 UTC"
+  },
+  {
+    "id": "20398275534",
+    "nome": "Soprador Termico Profissional 2000w Bico Removivel Controle Temperatura 127v",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwv-mcm5o1vkrfrn43",
+    "preco_antigo": 165.98,
+    "preco_novo": 130.9,
+    "desconto_percentual": 21.0,
+    "link_afiliado": "https://s.shopee.com.br/1CKYOIFHf",
+    "detectada_em": "01/12/2026 10:36 UTC"
+  },
+  {
+    "id": "58201694813",
+    "nome": "Politriz Lixadeira 5000 Rpm Roto Orbital 2 Bateria 1000 W",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mqouhhq4n7y925",
+    "preco_antigo": 354.9,
+    "preco_novo": 324.9,
+    "desconto_percentual": 8.0,
+    "link_afiliado": "https://s.shopee.com.br/3LSmWVEl8T",
+    "detectada_em": "01/12/2026 10:36 UTC"
+  },
+  {
+    "id": "58200614062",
+    "nome": "Serra Tico Tico 2 Bateria 350w Madeira Aco Aluminio Sem Fio",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh0wle3spsed31",
+    "preco_antigo": 545.9,
+    "preco_novo": 498.9,
+    "desconto_percentual": 9.0,
+    "link_afiliado": "https://s.shopee.com.br/6fjEUcSjbq",
+    "detectada_em": "01/12/2026 10:36 UTC"
+  },
+  {
     "id": "22399686860",
     "nome": "Escova de Banho Elétrica Silicone Massageadora Cerdas Macias Carregamento USB e Cabo Longo",
     "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mrvmhd850ykkfc",
@@ -58,145 +198,5 @@
     "desconto_percentual": 10.0,
     "link_afiliado": "https://s.shopee.com.br/40iTJmJKMf",
     "detectada_em": "30/11/2026 21:09 UTC"
-  },
-  {
-    "id": "23994326667",
-    "nome": "Base Reclinavel para Tupia RT0700C e DRT50 Makita 198987-9",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdy1-mdq6redhmzpm35",
-    "preco_antigo": 330.0,
-    "preco_novo": 297.0,
-    "desconto_percentual": 10.0,
-    "link_afiliado": "https://s.shopee.com.br/50b0VcFWKp",
-    "detectada_em": "30/11/2026 21:09 UTC"
-  },
-  {
-    "id": "58200634544",
-    "nome": "Talhadeira para Martelo Demolidor 28 x 410mm Encaixe Sextavado 28.6mm Makita D-61547",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-821dd-mh28x3zrsd1m9b",
-    "preco_antigo": 186.0,
-    "preco_novo": 167.4,
-    "desconto_percentual": 10.0,
-    "link_afiliado": "https://s.shopee.com.br/1CLZj72iq",
-    "detectada_em": "30/11/2026 21:08 UTC"
-  },
-  {
-    "id": "22293191023",
-    "nome": "Martelo Demolidor Sds A Bateria Makita Xgt 40v - Hm001gz",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdy0-lyawandnwp7ud3",
-    "preco_antigo": 3030.0,
-    "preco_novo": 2727.0,
-    "desconto_percentual": 10.0,
-    "link_afiliado": "https://s.shopee.com.br/qlSZG3s1x",
-    "detectada_em": "30/11/2026 21:08 UTC"
-  },
-  {
-    "id": "58202993251",
-    "nome": "Martelo Demolidor Encaixe Hexagonal 30mm 1600W Vonder Plus MDV 1645 (220V)",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8261h-mj9uzxs3g07796",
-    "preco_antigo": 2584.44,
-    "preco_novo": 2326.0,
-    "desconto_percentual": 10.0,
-    "link_afiliado": "https://s.shopee.com.br/BVlm26PNt",
-    "detectada_em": "30/11/2026 21:08 UTC"
-  },
-  {
-    "id": "22893011608",
-    "nome": "Mangueira de Entrada de Água 3m para Tanquinho Colormaq — Encaixe Perfeito, Flexível e Resistente",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mggj8dn3515089",
-    "preco_antigo": 36.0,
-    "preco_novo": 31.99,
-    "desconto_percentual": 11.0,
-    "link_afiliado": "https://s.shopee.com.br/9079HM8bqQ",
-    "detectada_em": "30/11/2026 07:58 UTC"
-  },
-  {
-    "id": "22697494673",
-    "nome": "Mangueira Saída de Água 3m Tanquinho Universal Drenagem Flexível Alta Resistência",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mggj8dn398ucc6",
-    "preco_antigo": 31.12,
-    "preco_novo": 29.5,
-    "desconto_percentual": 5.0,
-    "link_afiliado": "https://s.shopee.com.br/8pnj539FBN",
-    "detectada_em": "30/11/2026 07:58 UTC"
-  },
-  {
-    "id": "22893646196",
-    "nome": "Kit 12 Ferramenta Entalhe Madeira Artesanato Escultura Formão Cinzel",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mq1wijhdv9qa77",
-    "preco_antigo": 37.9,
-    "preco_novo": 34.11,
-    "desconto_percentual": 10.0,
-    "link_afiliado": "https://s.shopee.com.br/9pgGGd7QqS",
-    "detectada_em": "30/11/2026 07:55 UTC"
-  },
-  {
-    "id": "20797417922",
-    "nome": "Cinto Duplo Solze Verde Militar para ferramentas. Bolsa Multiuso + Coldre para parafusadeira + cinto acolchoado e fivela",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztp-mkvc11fb4gle98",
-    "preco_antigo": 139.9,
-    "preco_novo": 123.11,
-    "desconto_percentual": 12.0,
-    "link_afiliado": "https://s.shopee.com.br/6fjEUpakb3",
-    "detectada_em": "30/11/2026 07:52 UTC"
-  },
-  {
-    "id": "22599380159",
-    "nome": "Cinto Duplo Preto Solze Porta Parafusadeira Ferramentas + Multiuso",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mlp0iaq5l72f41",
-    "preco_antigo": 139.9,
-    "preco_novo": 125.91,
-    "desconto_percentual": 10.0,
-    "link_afiliado": "https://s.shopee.com.br/6fjEUalD51",
-    "detectada_em": "30/11/2026 07:52 UTC"
-  },
-  {
-    "id": "58207783749",
-    "nome": "Autonivelante espeçial impermeabilizante (PISO LIQUIDO )kit 20kg ARGAPRO",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-82622-mmc3wl292hvk0a",
-    "preco_antigo": 599.0,
-    "preco_novo": 551.08,
-    "desconto_percentual": 8.0,
-    "link_afiliado": "https://s.shopee.com.br/gS1LtHVE9",
-    "detectada_em": "29/11/2026 23:59 UTC"
-  },
-  {
-    "id": "23594894298",
-    "nome": "SUPER ARGAMASSA EPOXI 75mpa BI COMPONENTE / REPAROS SECAGEM RÁPIDA 21KG ARGAPRO",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-82633-mm1vxxwceznl4d",
-    "preco_antigo": 599.0,
-    "preco_novo": 551.08,
-    "desconto_percentual": 8.0,
-    "link_afiliado": "https://s.shopee.com.br/30pw8AHp5T",
-    "detectada_em": "29/11/2026 17:41 UTC"
-  },
-  {
-    "id": "23199495270",
-    "nome": "Cimento Queimado  Biosan Pisos 20kg – Alto Desempenho | Rende até 12m² | Aplicação sobre Cerâmica e Porcelanato",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mrhewgo1mhok9c",
-    "preco_antigo": 684.0,
-    "preco_novo": 636.12,
-    "desconto_percentual": 7.0,
-    "link_afiliado": "https://s.shopee.com.br/6AmxtyfVUv",
-    "detectada_em": "29/11/2026 17:41 UTC"
-  },
-  {
-    "id": "58206050194",
-    "nome": "Autonivelante kit 20kg com resina RENOVA NIVELA MAIS RAPIDO",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mlay49qb18g4b8",
-    "preco_antigo": 299.0,
-    "preco_novo": 275.08,
-    "desconto_percentual": 8.0,
-    "link_afiliado": "https://s.shopee.com.br/1CKYZHijx",
-    "detectada_em": "29/11/2026 17:40 UTC"
-  },
-  {
-    "id": "23494796310",
-    "nome": "Granito liquido autonivelante (BRANCO) kit 11kg impermit",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjzphe3pmtj701",
-    "preco_antigo": 599.0,
-    "preco_novo": 551.08,
-    "desconto_percentual": 8.0,
-    "link_afiliado": "https://s.shopee.com.br/BVkksH5Oy",
-    "detectada_em": "29/11/2026 17:40 UTC"
   }
 ]
