@@ -1,5 +1,85 @@
 [
   {
+    "id": "58216888917",
+    "nome": "Broca SDS Plus Irwin IW44480 Speedhammer 12x160mm Concreto Alvenaria Martelete Perfuratriz",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825aa-msbf4lc0qosm5f",
+    "preco_antigo": 33.0,
+    "preco_novo": 29.89,
+    "desconto_percentual": 9.0,
+    "link_afiliado": "https://s.shopee.com.br/AAJFBsNGuN",
+    "detectada_em": "04/12/2026 16:54 UTC"
+  },
+  {
+    "id": "20175848083",
+    "nome": "Spray Vedatudo 400ml Impermeabilizante Emborrachado Dryko",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mr3k4oo1st8n8b",
+    "preco_antigo": 79.9,
+    "preco_novo": 44.89,
+    "desconto_percentual": 44.0,
+    "link_afiliado": "https://s.shopee.com.br/9V3Xn72Bit",
+    "detectada_em": "04/12/2026 16:53 UTC"
+  },
+  {
+    "id": "42822481443",
+    "nome": "Caixa c/ 10 Bandeja para pintura 1000ml grande Preta - Castor",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-824hy-mfa23yyknjt8ab",
+    "preco_antigo": 123.56,
+    "preco_novo": 111.21,
+    "desconto_percentual": 10.0,
+    "link_afiliado": "https://s.shopee.com.br/5VXNfEIEzH",
+    "detectada_em": "04/12/2026 16:53 UTC"
+  },
+  {
+    "id": "10842335999",
+    "nome": "Bandeja para pintura 1000ml grande Preta - Castor",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfgr-m355bcq1a6yj13",
+    "preco_antigo": 23.16,
+    "preco_novo": 20.85,
+    "desconto_percentual": 10.0,
+    "link_afiliado": "https://s.shopee.com.br/5LDxSvIsKE",
+    "detectada_em": "04/12/2026 16:53 UTC"
+  },
+  {
+    "id": "11542340782",
+    "nome": "Bandeja para pintura 300ml média Preta - Castor",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rffs-m355b7kev85216",
+    "preco_antigo": 22.81,
+    "preco_novo": 20.53,
+    "desconto_percentual": 10.0,
+    "link_afiliado": "https://s.shopee.com.br/5qAE3qGyJJ",
+    "detectada_em": "04/12/2026 16:53 UTC"
+  },
+  {
+    "id": "16147695187",
+    "nome": "Bandeja para pintura 150ml pequena Preta - Castor",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfi5-m355ba6h055n63",
+    "preco_antigo": 21.44,
+    "preco_novo": 19.3,
+    "desconto_percentual": 10.0,
+    "link_afiliado": "https://s.shopee.com.br/5fqnrXHbeG",
+    "detectada_em": "04/12/2026 16:53 UTC"
+  },
+  {
+    "id": "20297498796",
+    "nome": "Kit 3 Bandejas para Pintura Grandes 1000ml  - Castor",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbk8-lolbn8gizdbe3e",
+    "preco_antigo": 33.14,
+    "preco_novo": 29.83,
+    "desconto_percentual": 10.0,
+    "link_afiliado": "https://s.shopee.com.br/6An4SSFhdL",
+    "detectada_em": "04/12/2026 16:53 UTC"
+  },
+  {
+    "id": "23994326667",
+    "nome": "Base Reclinavel para Tupia RT0700C e DRT50 Makita 198987-9",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdy1-mdq6redhmzpm35",
+    "preco_antigo": 330.0,
+    "preco_novo": 303.6,
+    "desconto_percentual": 8.0,
+    "link_afiliado": "https://s.shopee.com.br/50b927iWUA",
+    "detectada_em": "04/12/2026 16:50 UTC"
+  },
+  {
     "id": "22994179810",
     "nome": "Óculos de Sol Redondo Soldador Steampunk Retrô com Proteção Lateral uv400 Masculino Feminino",
     "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbibgg4wr5vc27",
@@ -118,85 +198,5 @@
     "desconto_percentual": 15.0,
     "link_afiliado": "https://s.shopee.com.br/7pvJnxbM4o",
     "detectada_em": "04/12/2026 07:46 UTC"
-  },
-  {
-    "id": "22093601310",
-    "nome": "Cinto Multifuncional Porta Ferramentas Solze + Cinto Reforçado",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdewj9z2e3lla8",
-    "preco_antigo": 62.9,
-    "preco_novo": 53.46,
-    "desconto_percentual": 15.0,
-    "link_afiliado": "https://s.shopee.com.br/6VPwDVgQmQ",
-    "detectada_em": "04/12/2026 07:46 UTC"
-  },
-  {
-    "id": "22994406657",
-    "nome": "Serra Sabre Serrote Portatil Elétrica 2 Bateria Profissional",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-meodsfyz8ttvca",
-    "preco_antigo": 387.9,
-    "preco_novo": 354.9,
-    "desconto_percentual": 9.0,
-    "link_afiliado": "https://s.shopee.com.br/4LLRdUtt2b",
-    "detectada_em": "04/12/2026 07:46 UTC"
-  },
-  {
-    "id": "57309166052",
-    "nome": "Um Conjunto De Detector De Metais Montado Na Parede , Scanner De Portátil , Pinos De Madeira , Localizador De Fios Vivos",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258r-mv021v48a6mh9f",
-    "preco_antigo": 50.74,
-    "preco_novo": 47.52,
-    "desconto_percentual": 6.0,
-    "link_afiliado": "https://s.shopee.com.br/9AQhOJ8IwC",
-    "detectada_em": "04/12/2026 07:45 UTC"
-  },
-  {
-    "id": "20498261192",
-    "nome": "Kit Tupia Elétrica 6mm 550W Bosch GKF 550 (220V)  Jogo de Fresas com 12 Peças 6mm para Tupia Vonder 53.14.120.120",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-824je-mpp5r9nvbvnlc8",
-    "preco_antigo": 1042.86,
-    "preco_novo": 671.6,
-    "desconto_percentual": 36.0,
-    "link_afiliado": "https://s.shopee.com.br/2LaNFhHvoB",
-    "detectada_em": "04/12/2026 07:44 UTC"
-  },
-  {
-    "id": "20797417922",
-    "nome": "Cinto Duplo Solze Verde Militar para ferramentas. Bolsa Multiuso + Coldre para parafusadeira + cinto acolchoado e fivela",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztp-mkvc11fb4gle98",
-    "preco_antigo": 139.9,
-    "preco_novo": 118.91,
-    "desconto_percentual": 15.0,
-    "link_afiliado": "https://s.shopee.com.br/3LSuRSc8uf",
-    "detectada_em": "04/12/2026 07:43 UTC"
-  },
-  {
-    "id": "22699146351",
-    "nome": "Adaptador para Parafusadeira Encaixe 1/4 Angular Magnético Profissional",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-82581-mgcsnqkmi87i54",
-    "preco_antigo": 50.0,
-    "preco_novo": 16.9,
-    "desconto_percentual": 66.0,
-    "link_afiliado": "https://s.shopee.com.br/4LLRdIYKsp",
-    "detectada_em": "04/12/2026 07:43 UTC"
-  },
-  {
-    "id": "58268946346",
-    "nome": "Mangueira Tam. Média Ar Condicionado Ka Se 2015 a 2018 1.5 ",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258t-mtikf0eofrbe7b",
-    "preco_antigo": 179.99,
-    "preco_novo": 162.0,
-    "desconto_percentual": 10.0,
-    "link_afiliado": "https://s.shopee.com.br/6fjL3YDpFH",
-    "detectada_em": "03/12/2026 11:19 UTC"
-  },
-  {
-    "id": "58269130604",
-    "nome": "Botina de Segurança Masculina EPI com CA Bota de Trabalho Cano Curto Elástico Construção Civil Obra Industrial",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258x-mtmwnwu5kydm5f",
-    "preco_antigo": 79.9,
-    "preco_novo": 60.9,
-    "desconto_percentual": 24.0,
-    "link_afiliado": "https://s.shopee.com.br/4B204vSY5S",
-    "detectada_em": "03/12/2026 11:19 UTC"
   }
 ]
