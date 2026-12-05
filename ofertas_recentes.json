@@ -1,5 +1,105 @@
 [
   {
+    "id": "10842336380",
+    "nome": "Rolo para pintura Lã Carneiro Profi 25MMx23CM s/cabo - Castor",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-82601-ml28f8nf29l2de",
+    "preco_antigo": 35.28,
+    "preco_novo": 31.76,
+    "desconto_percentual": 10.0,
+    "link_afiliado": "https://s.shopee.com.br/1Lhq443Dfl",
+    "detectada_em": "05/12/2026 07:22 UTC"
+  },
+  {
+    "id": "22797547147",
+    "nome": "Kit 3 Rolos de Pintura Não Respinga + 1 Cabo - Castor",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd5t-lvm4m4evkrzw73",
+    "preco_antigo": 38.78,
+    "preco_novo": 34.91,
+    "desconto_percentual": 10.0,
+    "link_afiliado": "https://s.shopee.com.br/1W1GGN2aKm",
+    "detectada_em": "05/12/2026 07:22 UTC"
+  },
+  {
+    "id": "19899072024",
+    "nome": "Kit 4 Rolos para Pintura Não Respinga Econ 10mmx23cm Castor",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbk6-lolblkg6sryi96",
+    "preco_antigo": 35.58,
+    "preco_novo": 32.03,
+    "desconto_percentual": 10.0,
+    "link_afiliado": "https://s.shopee.com.br/114zfS4ULf",
+    "detectada_em": "05/12/2026 07:22 UTC"
+  },
+  {
+    "id": "23593045223",
+    "nome": "Kit 2 Rolos de Pintura Não Respinga + 1 Cabo - Castor",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd61-lvm4mcz51o6p32",
+    "preco_antigo": 29.89,
+    "preco_novo": 26.91,
+    "desconto_percentual": 10.0,
+    "link_afiliado": "https://s.shopee.com.br/1BOPrl3r0g",
+    "detectada_em": "05/12/2026 07:22 UTC"
+  },
+  {
+    "id": "11242341181",
+    "nome": "Rolo para pintura Lã Master Plus 22MMx23CM c/cabo - Castor",
+    "imagem": "https://cf.shopee.com.br/file/e9c759db0802255c314a4df0ade30e94",
+    "preco_antigo": 28.15,
+    "preco_novo": 25.34,
+    "desconto_percentual": 10.0,
+    "link_afiliado": "https://s.shopee.com.br/gS9Gq5l1Z",
+    "detectada_em": "05/12/2026 07:22 UTC"
+  },
+  {
+    "id": "10742336568",
+    "nome": "Rolo para pintura Lã Carneiro Profi 25MMx23CM c/cabo - Castor",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd4c-luovvq5mvqoc5d",
+    "preco_antigo": 36.85,
+    "preco_novo": 33.17,
+    "desconto_percentual": 10.0,
+    "link_afiliado": "https://s.shopee.com.br/qlZT957ga",
+    "detectada_em": "05/12/2026 07:22 UTC"
+  },
+  {
+    "id": "23194247466",
+    "nome": "Jogo Ferramenta Maleta 200 Peças Completo Profissional Alicate Martelo Chaves Bits Preto Resistente.",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcjjesrj969taf",
+    "preco_antigo": 139.98,
+    "preco_novo": 123.19,
+    "desconto_percentual": 12.0,
+    "link_afiliado": "https://s.shopee.com.br/BVuF0R0ob",
+    "detectada_em": "05/12/2026 07:21 UTC"
+  },
+  {
+    "id": "58250073868",
+    "nome": "Kit Martelo Grande 25mm  + Alicate 6” Universal",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-82597-mgclc451z0217b",
+    "preco_antigo": 38.99,
+    "preco_novo": 36.99,
+    "desconto_percentual": 5.0,
+    "link_afiliado": "https://s.shopee.com.br/4qHjIOtJg2",
+    "detectada_em": "05/12/2026 07:20 UTC"
+  },
+  {
+    "id": "54159923149",
+    "nome": " Detector de Metal Profissional à Prova D’água IP68 MD4030 1 unidade, Caçador de Tesouros Subterrâneos ao Ar Livre",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134253-820mc-mnsyjwdybzsx14",
+    "preco_antigo": 360.64,
+    "preco_novo": 342.25,
+    "desconto_percentual": 5.0,
+    "link_afiliado": "https://s.shopee.com.br/AAJG9K3pJK",
+    "detectada_em": "05/12/2026 07:20 UTC"
+  },
+  {
+    "id": "22297732932",
+    "nome": "Paquímetro Digital 200mm 0,01mm Sem Saida de dados Absolute Mitutoyo 500-197-30",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxa-lz0fi3n9xlhi2d",
+    "preco_antigo": 1390.0,
+    "preco_novo": 1278.8,
+    "desconto_percentual": 8.0,
+    "link_afiliado": "https://s.shopee.com.br/W8kdXjQkl",
+    "detectada_em": "05/12/2026 07:19 UTC"
+  },
+  {
     "id": "23499160333",
     "nome": "Parafuso Telha Autobrocante 12x3/4 Sextavado com Arruela de Vedação Kit 200, 400 ou 600 Unidades",
     "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mtpgo1gf36rn54",
@@ -98,105 +198,5 @@
     "desconto_percentual": 10.0,
     "link_afiliado": "https://s.shopee.com.br/5fqnrXHbeG",
     "detectada_em": "04/12/2026 16:53 UTC"
-  },
-  {
-    "id": "20297498796",
-    "nome": "Kit 3 Bandejas para Pintura Grandes 1000ml  - Castor",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbk8-lolbn8gizdbe3e",
-    "preco_antigo": 33.14,
-    "preco_novo": 29.83,
-    "desconto_percentual": 10.0,
-    "link_afiliado": "https://s.shopee.com.br/6An4SSFhdL",
-    "detectada_em": "04/12/2026 16:53 UTC"
-  },
-  {
-    "id": "23994326667",
-    "nome": "Base Reclinavel para Tupia RT0700C e DRT50 Makita 198987-9",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdy1-mdq6redhmzpm35",
-    "preco_antigo": 330.0,
-    "preco_novo": 303.6,
-    "desconto_percentual": 8.0,
-    "link_afiliado": "https://s.shopee.com.br/50b927iWUA",
-    "detectada_em": "04/12/2026 16:50 UTC"
-  },
-  {
-    "id": "22994179810",
-    "nome": "Óculos de Sol Redondo Soldador Steampunk Retrô com Proteção Lateral uv400 Masculino Feminino",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbibgg4wr5vc27",
-    "preco_antigo": 59.99,
-    "preco_novo": 56.0,
-    "desconto_percentual": 7.0,
-    "link_afiliado": "https://s.shopee.com.br/2gDDeehRi7",
-    "detectada_em": "04/12/2026 07:49 UTC"
-  },
-  {
-    "id": "56812245895",
-    "nome": "Blocos Abrasivos De Diamante De 3 Peças Únicas 220/400/600 Arquivos De Mão Planos Marcados Em Cores Para Cozinha Ao Ar L",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825as-mu7ia6c80kjnb7",
-    "preco_antigo": 26.68,
-    "preco_novo": 22.61,
-    "desconto_percentual": 15.0,
-    "link_afiliado": "https://s.shopee.com.br/6An5p4YvS7",
-    "detectada_em": "04/12/2026 07:49 UTC"
-  },
-  {
-    "id": "58268494217",
-    "nome": "Fechadura Tranca Tras. Direita Banco Tras. Grand Siena 12-16",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mvn4wkvs61aa9b",
-    "preco_antigo": 126.99,
-    "preco_novo": 114.3,
-    "desconto_percentual": 10.0,
-    "link_afiliado": "https://s.shopee.com.br/2VtnSHo1kV",
-    "detectada_em": "04/12/2026 07:48 UTC"
-  },
-  {
-    "id": "58268946998",
-    "nome": "Fechadura Tampa Traseira Ka Se 2015 a 2018 Hatch ",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mvlw8ajg4flt3c",
-    "preco_antigo": 384.99,
-    "preco_novo": 346.5,
-    "desconto_percentual": 10.0,
-    "link_afiliado": "https://s.shopee.com.br/2LaNFyof5S",
-    "detectada_em": "04/12/2026 07:48 UTC"
-  },
-  {
-    "id": "58269862771",
-    "nome": "Fechadura Elétrica Dianteira Direita Mobi 2016 a 2020  ",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ad-mtzfjp2u50jk62",
-    "preco_antigo": 152.99,
-    "preco_novo": 137.7,
-    "desconto_percentual": 10.0,
-    "link_afiliado": "https://s.shopee.com.br/2BGx3fpIQP",
-    "detectada_em": "04/12/2026 07:48 UTC"
-  },
-  {
-    "id": "58269865145",
-    "nome": "Fechadura Tranca Capô Mobi 2016 a 2020 ",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mv4z14kfva4gba",
-    "preco_antigo": 90.99,
-    "preco_novo": 81.9,
-    "desconto_percentual": 10.0,
-    "link_afiliado": "https://s.shopee.com.br/1qe6f3qZ6J",
-    "detectada_em": "04/12/2026 07:48 UTC"
-  },
-  {
-    "id": "58210226912",
-    "nome": "Dobradiça Pino Pivotante Esfera Aço Inox 304 Polida Porta Madeira Suporta Até 150kg Polido",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mut9ffapv6ki4a",
-    "preco_antigo": 75.9,
-    "preco_novo": 64.95,
-    "desconto_percentual": 14.0,
-    "link_afiliado": "https://s.shopee.com.br/7VIS2yQbqg",
-    "detectada_em": "04/12/2026 07:48 UTC"
-  },
-  {
-    "id": "20499360565",
-    "nome": "Anel Prego Modelo Virgínia Ajustável Banhado A Ouro 18K/Prata 925 Feminino",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw7-lzayqmuy3k4q68",
-    "preco_antigo": 89.4,
-    "preco_novo": 22.9,
-    "desconto_percentual": 74.0,
-    "link_afiliado": "https://s.shopee.com.br/40iZsX94Hc",
-    "detectada_em": "04/12/2026 07:48 UTC"
   }
 ]
