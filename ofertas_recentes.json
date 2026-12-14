@@ -1,5 +1,35 @@
 [
   {
+    "id": "58216352919",
+    "nome": "Disco Diamantado Cortag 110mm Corte Seco Preciso Porcelanato Duo",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mrzv8g2jhyis60",
+    "preco_antigo": 157.23,
+    "preco_novo": 41.03,
+    "desconto_percentual": 74.0,
+    "link_afiliado": "https://s.shopee.com.br/gSPDXwepm",
+    "detectada_em": "14/12/2026 07:44 UTC"
+  },
+  {
+    "id": "58257777932",
+    "nome": "Manta liquida epoxi impermeabilizante super piso liquido kit 20kg",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-82623-mmc3rc8itma06e",
+    "preco_antigo": 699.0,
+    "preco_novo": 664.05,
+    "desconto_percentual": 5.0,
+    "link_afiliado": "https://s.shopee.com.br/5LEEm2pmQg",
+    "detectada_em": "14/12/2026 07:43 UTC"
+  },
+  {
+    "id": "20299574724",
+    "nome": "Trena Digital Com Nível Laser e Fita Métrica 4D Multi em 1 Com Visor TEM-Q65 EXBOM",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m50f0bk1dw1x8a",
+    "preco_antigo": 170.1,
+    "preco_novo": 157.0,
+    "desconto_percentual": 8.0,
+    "link_afiliado": "https://s.shopee.com.br/6VQBD45MmG",
+    "detectada_em": "14/12/2026 07:39 UTC"
+  },
+  {
     "id": "25142799793",
     "nome": "Protetores Auriculares de Silicone com Isolamento Acústico e Redução de Ruído, com Protetor de Ouvido em Espuma Macia.",
     "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdvq-mcamilcm3rhc19",
@@ -168,35 +198,5 @@
     "desconto_percentual": 30.0,
     "link_afiliado": "https://s.shopee.com.br/6fjaRMtZNe",
     "detectada_em": "13/12/2026 02:48 UTC"
-  },
-  {
-    "id": "23698772719",
-    "nome": "CONJUNTO 6 DISCOS DE CORTE MADEIRA 24 DENTES PEDREIRO MARCENEIRO CONSTRUTOR",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdve-mctjq58h7lyxdb",
-    "preco_antigo": 40.0,
-    "preco_novo": 20.0,
-    "desconto_percentual": 50.0,
-    "link_afiliado": "https://s.shopee.com.br/7Afr2HrfMj",
-    "detectada_em": "13/12/2026 02:48 UTC"
-  },
-  {
-    "id": "45211941698",
-    "nome": "Kit de Pintura Completo Bandeja + Rolo 23cm + Pincel",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-msidwe90smbr74",
-    "preco_antigo": 36.99,
-    "preco_novo": 29.99,
-    "desconto_percentual": 19.0,
-    "link_afiliado": "https://s.shopee.com.br/5fr3FQiXrm",
-    "detectada_em": "13/12/2026 02:47 UTC"
-  },
-  {
-    "id": "23294231698",
-    "nome": "KIT 10 DISCOS DE CORTE 30 DENTES PARA MADEIRA 4\" SERRA CIRCULAR PEDREIRO CONSTRUÇAO",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mccvz11enjoo76",
-    "preco_antigo": 39.99,
-    "preco_novo": 30.0,
-    "desconto_percentual": 25.0,
-    "link_afiliado": "https://s.shopee.com.br/7pvTU0pvrM",
-    "detectada_em": "13/12/2026 02:46 UTC"
   }
 ]
