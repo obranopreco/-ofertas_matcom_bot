@@ -1,5 +1,15 @@
 [
   {
+    "id": "22398213628",
+    "nome": "Escova De Carvão Serra Policorte Makita Mlc140 - 02 Pares",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m69qpg6k3amd77",
+    "preco_antigo": 25.9,
+    "preco_novo": 21.5,
+    "desconto_percentual": 17.0,
+    "link_afiliado": "https://s.shopee.com.br/8VBFai368T",
+    "detectada_em": "16/12/2026 01:00 UTC"
+  },
+  {
     "id": "19097928651",
     "nome": "Quadro Distribuicao 36 Disjuntores Din Embutir Enerbras",
     "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1gjplhr515477",
@@ -188,15 +198,5 @@
     "desconto_percentual": 5.0,
     "link_afiliado": "https://s.shopee.com.br/5LEEm2pmQg",
     "detectada_em": "14/12/2026 07:43 UTC"
-  },
-  {
-    "id": "20299574724",
-    "nome": "Trena Digital Com Nível Laser e Fita Métrica 4D Multi em 1 Com Visor TEM-Q65 EXBOM",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m50f0bk1dw1x8a",
-    "preco_antigo": 170.1,
-    "preco_novo": 157.0,
-    "desconto_percentual": 8.0,
-    "link_afiliado": "https://s.shopee.com.br/6VQBD45MmG",
-    "detectada_em": "14/12/2026 07:39 UTC"
   }
 ]
