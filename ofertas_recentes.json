@@ -1,5 +1,15 @@
 [
   {
+    "id": "21098002169",
+    "nome": "Kit 12 Ferramenta Entalhe Madeira Artesanato Escultura Formão Cinzel",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ra1i-m552pwjj3p93b1",
+    "preco_antigo": 37.9,
+    "preco_novo": 34.11,
+    "desconto_percentual": 10.0,
+    "link_afiliado": "https://s.shopee.com.br/3B9mwKWU1J",
+    "detectada_em": "16/12/2026 12:19 UTC"
+  },
+  {
     "id": "22398213628",
     "nome": "Escova De Carvão Serra Policorte Makita Mlc140 - 02 Pares",
     "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m69qpg6k3amd77",
@@ -188,15 +198,5 @@
     "desconto_percentual": 74.0,
     "link_afiliado": "https://s.shopee.com.br/gSPDXwepm",
     "detectada_em": "14/12/2026 07:44 UTC"
-  },
-  {
-    "id": "58257777932",
-    "nome": "Manta liquida epoxi impermeabilizante super piso liquido kit 20kg",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-82623-mmc3rc8itma06e",
-    "preco_antigo": 699.0,
-    "preco_novo": 664.05,
-    "desconto_percentual": 5.0,
-    "link_afiliado": "https://s.shopee.com.br/5LEEm2pmQg",
-    "detectada_em": "14/12/2026 07:43 UTC"
   }
 ]
