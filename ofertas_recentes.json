@@ -1,5 +1,45 @@
 [
   {
+    "id": "14018263197",
+    "nome": "Tinta Pinta Piso Fosco Azul 3,6 Litros Coral",
+    "imagem": "https://cf.shopee.com.br/file/671115fff57ee237ad69390baf57352d",
+    "preco_antigo": 166.38,
+    "preco_novo": 143.09,
+    "desconto_percentual": 14.0,
+    "link_afiliado": "https://s.shopee.com.br/9pge8FDmiP",
+    "detectada_em": "16/12/2026 21:40 UTC"
+  },
+  {
+    "id": "15718265459",
+    "nome": "Tinta Pinta Piso Fosco Preto 3,6 Litros Coral",
+    "imagem": "https://cf.shopee.com.br/file/c8fa1329c3637087d3df0f68867b164e",
+    "preco_antigo": 166.38,
+    "preco_novo": 143.09,
+    "desconto_percentual": 14.0,
+    "link_afiliado": "https://s.shopee.com.br/8po6wPHakB",
+    "detectada_em": "16/12/2026 21:40 UTC"
+  },
+  {
+    "id": "20199264401",
+    "nome": "Porta Ferramentas Multifuncional Para Eletricistas Solze Sem Cinto",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me7db3844ttt10",
+    "preco_antigo": 53.79,
+    "preco_novo": 45.72,
+    "desconto_percentual": 15.0,
+    "link_afiliado": "https://s.shopee.com.br/7KzJ9dFO6t",
+    "detectada_em": "16/12/2026 21:40 UTC"
+  },
+  {
+    "id": "23392597893",
+    "nome": "Martelete Pneumático 150MM 4500 RPM 4 Formões",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbmt-lox0e83gqpmu53",
+    "preco_antigo": 246.64,
+    "preco_novo": 172.64,
+    "desconto_percentual": 30.0,
+    "link_afiliado": "https://s.shopee.com.br/3qPV6Z3fLY",
+    "detectada_em": "16/12/2026 21:40 UTC"
+  },
+  {
     "id": "21098002169",
     "nome": "Kit 12 Ferramenta Entalhe Madeira Artesanato Escultura Formão Cinzel",
     "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ra1i-m552pwjj3p93b1",
@@ -158,45 +198,5 @@
     "desconto_percentual": 9.0,
     "link_afiliado": "https://s.shopee.com.br/2Vu3Ob2E4X",
     "detectada_em": "15/12/2026 04:54 UTC"
-  },
-  {
-    "id": "43833363775",
-    "nome": "Trena a Laser Digital Stanley STHT77802-LA 40m Alta Precisão",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258d-mrm3riava58k87",
-    "preco_antigo": 254.0,
-    "preco_novo": 231.0,
-    "desconto_percentual": 9.0,
-    "link_afiliado": "https://s.shopee.com.br/2LadCI2rPU",
-    "detectada_em": "15/12/2026 04:54 UTC"
-  },
-  {
-    "id": "23298832475",
-    "nome": "Tupia de Coluna 1300w Bosch GOF130  Jogo de Fresas para Madeira 6mm com 12 Pecas - 220v",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdyt-mdq5shjwvt5h15",
-    "preco_antigo": 1525.0,
-    "preco_novo": 1403.0,
-    "desconto_percentual": 8.0,
-    "link_afiliado": "https://s.shopee.com.br/1CjpVORvv",
-    "detectada_em": "15/12/2026 04:53 UTC"
-  },
-  {
-    "id": "58271215579",
-    "nome": "Soprador Térmico 2000W 220V Pistola de Ar Quente com Bico Removível Remover Tinta Adesivo Película Moldar Plástico 650°C",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-muviv83qkcu967",
-    "preco_antigo": 212.9,
-    "preco_novo": 154.9,
-    "desconto_percentual": 27.0,
-    "link_afiliado": "https://s.shopee.com.br/3g5zpoCcad",
-    "detectada_em": "15/12/2026 04:53 UTC"
-  },
-  {
-    "id": "58216352919",
-    "nome": "Disco Diamantado Cortag 110mm Corte Seco Preciso Porcelanato Duo",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mrzv8g2jhyis60",
-    "preco_antigo": 157.23,
-    "preco_novo": 41.03,
-    "desconto_percentual": 74.0,
-    "link_afiliado": "https://s.shopee.com.br/gSPDXwepm",
-    "detectada_em": "14/12/2026 07:44 UTC"
   }
 ]
