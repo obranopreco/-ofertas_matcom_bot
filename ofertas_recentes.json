@@ -1,5 +1,75 @@
 [
   {
+    "id": "23693977580",
+    "nome": "Torneira para pia de cozinha preta/gourmet/bancada/para filtro, máquina e Purificador 1/4, 1/2, 3/4",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdhpqwmw8ukxf9",
+    "preco_antigo": 104.99,
+    "preco_novo": 88.99,
+    "desconto_percentual": 15.0,
+    "link_afiliado": "https://s.shopee.com.br/3LTd1RvheH",
+    "detectada_em": "01/01/2027 06:31 UTC"
+  },
+  {
+    "id": "58266882113",
+    "nome": "Broca SDS Plus Alvenaria 10mm 260mm Ingco DBH1211004 para Concreto Martelete Perfuração",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258o-msbf6592h34055",
+    "preco_antigo": 43.18,
+    "preco_novo": 34.13,
+    "desconto_percentual": 21.0,
+    "link_afiliado": "https://s.shopee.com.br/6fk4zSCA6a",
+    "detectada_em": "01/01/2027 06:29 UTC"
+  },
+  {
+    "id": "23398068242",
+    "nome": "Scarpin Vizzano Feminino Salto Baixo Fino Macio Original Preto Verniz 1185",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3glm038kgmw79",
+    "preco_antigo": 139.9,
+    "preco_novo": 112.9,
+    "desconto_percentual": 19.0,
+    "link_afiliado": "https://s.shopee.com.br/907zle1mib",
+    "detectada_em": "01/01/2027 06:27 UTC"
+  },
+  {
+    "id": "22893646196",
+    "nome": "Kit 12 Ferramenta Entalhe Madeira Artesanato Escultura Formão Cinzel",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mq1wijhdv9qa77",
+    "preco_antigo": 37.9,
+    "preco_novo": 34.11,
+    "desconto_percentual": 10.0,
+    "link_afiliado": "https://s.shopee.com.br/9fNgYnwSio",
+    "detectada_em": "01/01/2027 06:27 UTC"
+  },
+  {
+    "id": "21098002169",
+    "nome": "Kit 12 Ferramenta Entalhe Madeira Artesanato Escultura Formão Cinzel",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ra1i-m552pwjj3p93b1",
+    "preco_antigo": 37.9,
+    "preco_novo": 34.11,
+    "desconto_percentual": 10.0,
+    "link_afiliado": "https://s.shopee.com.br/9V4GMUx63l",
+    "detectada_em": "01/01/2027 06:27 UTC"
+  },
+  {
+    "id": "22099045845",
+    "nome": "Lixadeira Orbital 200W com Coletor de Pó Bosch GSS 20-18A (220V)",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-82580-mfv2zke4dd6y8c",
+    "preco_antigo": 728.57,
+    "preco_novo": 536.0,
+    "desconto_percentual": 26.0,
+    "link_afiliado": "https://s.shopee.com.br/60UOBsWnYB",
+    "detectada_em": "01/01/2027 06:24 UTC"
+  },
+  {
+    "id": "58266886021",
+    "nome": "Esmerilhadeira Angular Ingco 4.1/2 1100W 220V AG110038-9 Disco Corte Desbaste",
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259a-msbeudn53y13f1",
+    "preco_antigo": 603.68,
+    "preco_novo": 526.1,
+    "desconto_percentual": 13.0,
+    "link_afiliado": "https://s.shopee.com.br/2Lb5p6ptck",
+    "detectada_em": "01/01/2027 06:23 UTC"
+  },
+  {
     "id": "22499882603",
     "nome": "KIT FITA ISOLANTE GÜNTHER PREMIUM 20 METROS X 18MM – 20, 50 OU 100 UNIDADES",
     "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mvgeclnvu5ts2a",
@@ -110,16 +180,6 @@
     "detectada_em": "30/12/2026 05:58 UTC"
   },
   {
-    "id": "21098002169",
-    "nome": "Kit 12 Ferramenta Entalhe Madeira Artesanato Escultura Formão Cinzel",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ra1i-m552pwjj3p93b1",
-    "preco_antigo": 37.9,
-    "preco_novo": 34.11,
-    "desconto_percentual": 10.0,
-    "link_afiliado": "https://s.shopee.com.br/50bkaVZj0p",
-    "detectada_em": "30/12/2026 05:57 UTC"
-  },
-  {
     "id": "23699522121",
     "nome": "Alicate Compressão Coaxial Conector Rg6 Rg59 Crimpar",
     "imagem": "https://cf.shopee.com.br/file/sg-11134201-824he-mpmky98exrlu74",
@@ -138,65 +198,5 @@
     "desconto_percentual": 9.0,
     "link_afiliado": "https://s.shopee.com.br/1gLIcFuSVr",
     "detectada_em": "30/12/2026 05:56 UTC"
-  },
-  {
-    "id": "22599380159",
-    "nome": "Cinto Duplo Preto Solze Porta Parafusadeira Ferramentas + Multiuso",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mlp0iaq5l72f41",
-    "preco_antigo": 139.9,
-    "preco_novo": 132.9,
-    "desconto_percentual": 5.0,
-    "link_afiliado": "https://s.shopee.com.br/7AgEkdkKKI",
-    "detectada_em": "30/12/2026 05:54 UTC"
-  },
-  {
-    "id": "18899250025",
-    "nome": "PROTETOR AURICULAR PARA CAHORRO",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-luyytvogheudc9",
-    "preco_antigo": 88.0,
-    "preco_novo": 79.2,
-    "desconto_percentual": 10.0,
-    "link_afiliado": "https://s.shopee.com.br/2gDp7snRy9",
-    "detectada_em": "29/12/2026 23:27 UTC"
-  },
-  {
-    "id": "22198895622",
-    "nome": "Trena Digital a Laser 40m/60m Portátil com Display LCD Alta Precisão e Funções de Medição",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mpxzoklxx3b46b",
-    "preco_antigo": 229.54,
-    "preco_novo": 160.67,
-    "desconto_percentual": 30.0,
-    "link_afiliado": "https://s.shopee.com.br/2gDpo6cynm",
-    "detectada_em": "29/12/2026 23:23 UTC"
-  },
-  {
-    "id": "22994297397",
-    "nome": "Alicate de Crimpagem Rede RJ45 RJ12 RJ11 com Catraca de Pressão - FRM-ACR300 - Exbom",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-md4w7jqamnuabc",
-    "preco_antigo": 49.99,
-    "preco_novo": 35.0,
-    "desconto_percentual": 30.0,
-    "link_afiliado": "https://s.shopee.com.br/5AvD7kDKbJ",
-    "detectada_em": "29/12/2026 17:06 UTC"
-  },
-  {
-    "id": "40210863497",
-    "nome": " Kit de 400 unidades de colchetes de pressão metálicos - ferramentas de pliers para artesanato e projetos de costura DIY",
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-823ok-mp4lafluh8ni25",
-    "preco_antigo": 64.3,
-    "preco_novo": 55.92,
-    "desconto_percentual": 13.0,
-    "link_afiliado": "https://s.shopee.com.br/BWXAYWMkJ",
-    "detectada_em": "29/12/2026 17:06 UTC"
-  },
-  {
-    "id": "20096993061",
-    "nome": "Chave De Teste Detector De Tensão Eletricista Profissional",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mpb3htk3ft39f0",
-    "preco_antigo": 19.9,
-    "preco_novo": 14.93,
-    "desconto_percentual": 25.0,
-    "link_afiliado": "https://s.shopee.com.br/2BHYBZWgzv",
-    "detectada_em": "29/12/2026 17:05 UTC"
   }
 ]
